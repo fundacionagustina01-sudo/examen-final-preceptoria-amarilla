@@ -8,3 +8,4 @@ https://gamma.app/docs/Convivencia-digital-en-3-A-bwqr9erxd5z1v9t
 3. Hallazgo principal 1 (según tu consigna)
 4. Hallazgo principal 2, con gráfico (según tu consigna)
 5. Recomendación final
+ 
