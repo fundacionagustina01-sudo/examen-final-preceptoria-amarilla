@@ -9,3 +9,4 @@ Informe de **1 a 2 páginas** con estas secciones:
 
 ## Entrega
 Subí a esta carpeta **únicamente** el archivo `informe.docx`.
+[informe_convivencia_ciberacoso_.docx](https://github.com/user-attachments/files/36411338/informe_convivencia_ciberacoso_.docx)
