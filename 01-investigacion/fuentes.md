@@ -11,6 +11,8 @@ https://www.perplexity.ai/session/9d16152d-cbfc-402c-832b-a2f3bfaf2076
 ## Búsqueda 2
 - **Pregunta que hice:** ¿Qué resolución de Misiones regula los Acuerdos Escolares de Convivencia?
 - **Dato obtenido:** La Resolución 257 del 17/08/2023 del Ministerio de Educación de Misiones aprobó las "Orientaciones y Lineamientos para la construcción de Acuerdos de Convivencia Escolar" . Prevé jornadas sin suspensión de clases para debatirlos con familias, docentes y estudiantes. También figura la Res. CGE 5446/2017 para secundaria .
+- <img width="2400" height="825" alt="encuesta_convivencia" src="https://github.com/user-attachments/assets/865c9395-04c4-488d-8cbf-bab192718561" />
+
 
 ## Búsqueda 3
 - **Pregunta que hice:** ¿Qué dice el art. 9 de la Ley 26.061, qué dice el art. 123 de la Ley 26.206 y qué funciones tiene el preceptor en Misiones?
